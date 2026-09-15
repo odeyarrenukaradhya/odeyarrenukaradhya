@@ -6,6 +6,7 @@
   <img src="https://komarev.com/ghpvc/?username=Gagan41&&style=flat-square" />
 </p>
 
+<p align="center">
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/renukaradhyaodeyar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:odeyarrenukaradhya@gmail.com) 
 
@@ -21,5 +22,5 @@
 
 ---
 [![](https://visitcount.itsvg.in/api?id=odeyarrenukaradhya&icon=6&color=4)](https://visitcount.itsvg.in)
-
+</p>
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
