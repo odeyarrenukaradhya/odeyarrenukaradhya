@@ -1,6 +1,9 @@
 # 💫 About Me:
 🔭I'm currently learning MERN stack and UI/UX<br>🧑🏼‍💻I'm passionate about Designing and Frontend development<br>📬How to reach me: odeyarrenukaradhya@gmail.com
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Gagan41&&style=flat-square" />
+</p>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/renukaradhyaodeyar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:odeyarrenukaradhya@gmail.com) 
