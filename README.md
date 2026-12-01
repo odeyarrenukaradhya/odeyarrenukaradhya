@@ -1,5 +1,5 @@
 <p align="center"> # 💫 About Me:
-🔭I'm currently learning MERN stack and UI/UX<br>🧑🏼‍💻I'm passionate about Designing and Frontend development<br>📬How to reach me: odeyarrenukaradhya@gmail.com 
+🔭I'm currently learning Product Building and UI/UX<br>🧑🏼‍💻I'm passionate about Designing and Frontend development<br>📬How to reach me: odeyarrenukaradhya@gmail.com 
 </p>
 
 <p align="center">
